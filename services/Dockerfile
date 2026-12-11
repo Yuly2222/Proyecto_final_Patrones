@@ -1,6 +1,6 @@
 # Una sola receta, una imagen por microservicio:
 #   docker build --build-arg SERVICE=billing -t aegisvolt/billing services/
-FROM python:3.12-slim
+FROM python:3.13-slim
 ARG SERVICE
 WORKDIR /app
 COPY requirements.txt .
